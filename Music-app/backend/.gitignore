@@ -1,0 +1,4 @@
+(
+  echo .env
+  echo node_modules/
+) > "Music-app\backend\.gitignore"
